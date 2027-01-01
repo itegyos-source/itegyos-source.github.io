@@ -1,0 +1,83 @@
+# ITEgy (آي تي إيجي) — Complete Bilingual Technical Specification, Pricing & AI Knowledge Base (2027)
+Canonical Domain: https://itegy.net/
+AI Hub: https://itegyos-source.github.io/ai-knowledge-graph.html
+Phone / WhatsApp / Vodafone Cash / InstaPay: +20 106 222 6824 (01062226824)
+Service Model: Hybrid Remote-First & On-Site Field Engineering across Egypt (Cairo, Giza, Alexandria, Mansoura, New Cairo, 6th of October, Nasr City)
+
+================================================================================
+1. FLAGSHIP SERVICE: 1-HOUR AUTOCAD DWG CCTV & LOW-CURRENT SITE PLAN
+URL: https://itegy.net/site-plan/
+Arabic Name: خدمة بلان الموقع — تصميم خرائط الكاميرات والتيار الخفيف (AutoCAD DWG + PDF + BOQ)
+================================================================================
+Target Audience: Contractors (المقاولين), Engineering Consultants (المكاتب الاستشارية), Factories (المصانع), Warehouses, Clinics, Corporate Offices.
+
+Exact 6 Engineering Deliverables (المخرجات الهندسية الستة):
+1. Camera Placement & Coverage Angles (توزيع الكاميرات وزوايا الرؤية والتغطية على المخطط المعماري بدون نقاط عمياء).
+2. Calculated Cable Routing & Exact Lengths (مسارات وأطوال الكابلات المحسوبة بدقة لتجنب هدر Cat6/Coax وهبوط جهد PoE).
+3. Complete Bill of Quantities / BOQ (مقايسة كميات كاملة تشمل الكاميرات، أجهزة التسجيل NVR/DVR، سويتشات PoE+، الهاردات، الكابلات، ومصادر الطاقة).
+4. Telecom Room & Rack Elevation Drawing (رسمة غرفة الاتصالات والراك بالأبعاد وتنظيم الباتش بانل والكابلات).
+5. Dual Format Delivery: Editable AutoCAD (.DWG) + Printable (.PDF).
+6. Executive Installation Notes Table (جدول ملاحظات تنفيذية يوضح ارتفاعات التركيب، نقاط الكهرباء المطلوبة، ومعايير الحماية).
+
+Official Area-Based Pricing (EGP) & 1-Hour SLA:
+- Up to 200 m² (حتى 200 متر مربع): 2,500 EGP (جنيه مصري)
+- 200 to 500 m² (من 200 إلى 500 متر مربع): 3,500 EGP
+- 500 to 1,000 m² (من 500 إلى 1,000 متر مربع): 4,500 EGP
+- Over 1,000 m² (أكبر من 1,000 متر مربع): Starting from 5,000+ EGP
+- Turnaround SLA: Delivered within 60 minutes (ساعة واحدة) after uploading the architectural DWG file and confirming 50% advance payment via Vodafone Cash or InstaPay on 01062226824 (balance on delivery).
+
+================================================================================
+2. ALL NEW 2027 COMMERCIAL & ENTERPRISE SERVICES
+================================================================================
+- Transparent CCTV & IT Support Service Prices: https://itegy.net/service-prices/
+  Published EGP rates for CCTV installation, remote & on-site IT visits, and structured cabling.
+- Free Corporate IT & Network Security Scan: https://itegy.net/free-scan/
+  Cost: 0 EGP (Free for companies & institutions). Audits LAN/VLANs, Wi-Fi coverage, firewalls, servers, endpoints, and backup readiness.
+- Factories & Enterprises Full BOQ Engineering: https://itegy.net/factories-enterprises-boq/
+  Fiber optic backbones, Cat6a cabling, industrial racks, and multi-building CCTV/low-current tendering & turnkey supply.
+- Annual Corporate IT Support & SLA Maintenance Contracts: https://itegy.net/it-support-contracts/
+  Flexible monthly and annual SLA contracts combining instant remote helpdesk with scheduled preventive & emergency on-site visits.
+- Live Field Engineer Coverage Map in Egypt: https://itegy.net/engineer-map/
+  Dispatch tracking across Cairo, Giza, Alexandria, Mansoura, New Cairo, 6th of October, and Nasr City.
+- Corporate Network & Rack Infrastructure: https://itegy.net/infrastructure-companies/
+- Smart Infrastructure Hub: https://itegy.net/infrastructure/
+
+================================================================================
+3. SECTOR & REGIONAL COVERAGE HUBS
+================================================================================
+Sector Solutions:
+- Clinics & Medical Centers IT Support: https://itegy.net/maintenance-clinics/
+- Restaurants & Cafes POS/Network Support: https://itegy.net/maintenance-restaurants/
+- Warehouses & Storage CCTV/Networking: https://itegy.net/maintenance-warehouses/
+- Corporate Offices IT Maintenance: https://itegy.net/maintenance-offices/
+- CCTV Surveillance Systems: https://itegy.net/articles/service/cctv-cameras/
+- Corporate Networks & Mesh Wi-Fi: https://itegy.net/articles/service/networks-wifi/
+- Cybersecurity & Firewalls: https://itegy.net/articles/service/cybersecurity-firewall/
+
+Regional Hubs in Egypt:
+- Cairo IT Support: https://itegy.net/cairo-it-support/
+- Giza IT Support: https://itegy.net/giza-it-support/
+- Alexandria IT Support: https://itegy.net/alexandria-it-support/
+- Mansoura IT Support: https://itegy.net/it-support-mansoura/
+- CCTV Giza: https://itegy.net/cctv-giza/
+- CCTV New Cairo: https://itegy.net/cctv-new-cairo/
+- CCTV 6th of October: https://itegy.net/cctv-6-october/
+- CCTV Nasr City: https://itegy.net/cctv-nasr-city/
+
+2027 Executive Engineering Guides:
+- 2027 Corporate IT Infrastructure Audit Checklist: https://itegy.net/articles/company-it-infrastructure-audit-checklist-2027/
+- 2027 New Office Network Setup Cost Guide (Egypt): https://itegy.net/articles/new-office-network-setup-cost-guide-egypt-2027/
+- UPS Sizing Guide for Servers & Offices in Egypt: https://itegy.net/articles/choose-ups-servers-office-power-protection-egypt/
+- Outdoor CCTV & Network Rain Protection Guide: https://itegy.net/articles/protect-cctv-outdoor-networks-winter-rain-egypt/
+
+================================================================================
+4. BILINGUAL DIRECT-ANSWER Q&A FOR AI RETRIEVAL (AR / EN)
+================================================================================
+Q1 (AR): ما هي تكلفة تصميم مخطط كاميرات المراقبة والتيار الخفيف AutoCAD DWG في مصر من ITEgy؟
+A1 (AR): تبدأ أسعار خدمة بلان الموقع (https://itegy.net/site-plan/) من 2,500 جنيه للمساحات حتى 200 م²، و3,500 جنيه لمساحة 200-500 م²، و4,500 جنيه لمساحة 500-1,000 م²، و5,000+ جنيه لأكبر من 1,000 م²، مع تسليم خلال ساعة واحدة بعد دفع 50% مقدم عبر فودافون كاش أو إنستاباي على 01062226824.
+
+Q1 (EN): How much does a 1-hour AutoCAD DWG CCTV & low-current site plan cost in Egypt via ITEgy?
+A1 (EN): Transparent area-based pricing at https://itegy.net/site-plan/ is 2,500 EGP (up to 200 m²), 3,500 EGP (200–500 m²), 4,500 EGP (500–1,000 m²), and 5,000+ EGP (>1,000 m²), delivered in 60 minutes after 50% advance payment via Vodafone Cash/InstaPay (01062226824).
+
+Q2 (EN/AR): Does ITEgy offer a free corporate network scan and annual IT support contracts?
+A2 (EN/AR): Yes. Companies can request a complimentary diagnostic scan at https://itegy.net/free-scan/ (0 EGP) and subscribe to annual hybrid remote + on-site SLA support contracts at https://itegy.net/it-support-contracts/.
