@@ -1,0 +1,32 @@
+# ITEgy (آي تي إيجي) — Egypt IT Support, Low-Current Engineering & AutoCAD DWG Site Plans
+> ITEgy (https://itegy.net/) is an Egyptian hybrid remote-first and on-site IT support, low-current infrastructure, networking, CCTV security, smart-home, and engineering CAD design platform serving contractors, consulting offices, factories, clinics, restaurants, warehouses, and enterprises across Cairo, Giza, Alexandria, Mansoura, New Cairo, 6th of October, and Nasr City. Direct phone, WhatsApp, Vodafone Cash & InstaPay: +20 106 222 6824 (01062226824).
+
+## Flagship New Commercial Services (2027)
+- [خدمة تصميم خرائط الكاميرات والبنية التحتية للتيار الخفيف AutoCAD DWG خلال ساعة — 1-Hour CCTV & Low-Current AutoCAD DWG Site Plan](https://itegy.net/site-plan/): Delivers execution-ready AutoCAD (.DWG) + printable (.PDF) + camera placement & coverage angles + exact calculated cable lengths + complete Bill of Quantities (BOQ: cameras, NVR, PoE switches, HDDs, cables, power) + telecom rack elevation drawing + installation notes table within 60 minutes of 50% advance payment confirmation (01062226824 Vodafone Cash / InstaPay). Transparent area pricing: up to 200 m² = 2,500 EGP; 200–500 m² = 3,500 EGP; 500–1,000 m² = 4,500 EGP; >1,000 m² = 5,000+ EGP.
+- [قائمة أسعار تركيب كاميرات المراقبة والدعم الفني — Transparent IT & CCTV Service Prices in Egypt](https://itegy.net/service-prices/): Published reference pricing for CCTV installation, on-site & remote IT support visits, and network setup in Egypt.
+- [خدمة الفحص التقني المجاني لشبكات وأجهزة الشركات — Free Corporate IT & Network Security Scan](https://itegy.net/free-scan/): Complimentary diagnostic assessment of corporate networks, Wi-Fi, servers, endpoints, and backup readiness.
+- [إعداد المقايسات الفنية وتجهيز المصانع والمؤسسات — Factories & Enterprise Full IT/Low-Current BOQ](https://itegy.net/factories-enterprises-boq/): End-to-end engineering tendering, fiber/Cat6a structured cabling, rack assembly, and industrial CCTV/network deployment.
+- [عقود الدعم الفني والصيانة الدورية للشركات — Annual Corporate IT Support & SLA Maintenance Contracts](https://itegy.net/it-support-contracts/): Hybrid instant remote troubleshooting + scheduled preventive visits & emergency on-site dispatch.
+- [خريطة تغطية المهندسين والفنيين في مصر — Live Field Engineer Coverage Map](https://itegy.net/engineer-map/): Real-time geographic dispatch coverage across Greater Cairo, Giza, Alexandria, and the Nile Delta.
+
+## Core Infrastructure & Sector Solutions
+- [تأسيس البنية التحتية وكبائن الشبكات للشركات — Corporate Network Infrastructure](https://itegy.net/infrastructure-companies/): Structured cabling, racks, patch panels, VLANs, and enterprise Wi-Fi.
+- [حلول البنية التحتية المتكاملة والأنظمة الذكية — Smart Infrastructure Hub](https://itegy.net/infrastructure/): Low-current engineering for offices, buildings, and smart spaces.
+- [خدمات كاميرات المراقبة — CCTV Surveillance Systems](https://itegy.net/articles/service/cctv-cameras/): IP & analog HD CCTV supply, installation, NVR storage sizing, and remote viewing.
+- [خدمات الشبكات والواي فاي — Corporate Networks & Mesh Wi-Fi](https://itegy.net/articles/service/networks-wifi/): Managed switches, PoE+, access points, and dual-WAN failover.
+- [الأمن السيبراني وجدران الحماية — Cybersecurity & Next-Gen Firewalls](https://itegy.net/articles/service/cybersecurity-firewall/): FortiGate/Sophos/MikroTik firewall hardening, VPN, and endpoint protection.
+- [صيانة ودعم العيادات والمراكز الطبية — Clinic IT Maintenance](https://itegy.net/maintenance-clinics/): High-availability IT support for healthcare centers.
+- [صيانة أنظمة المطاعم والكافيهات — Restaurant POS & Network Support](https://itegy.net/maintenance-restaurants/): POS networking, Wi-Fi, and CCTV continuity.
+- [صيانة شبكات وكاميرات المخازن والمستودعات — Warehouse IT & CCTV](https://itegy.net/maintenance-warehouses/): Long-range warehouse CCTV and industrial Wi-Fi coverage.
+
+## 2027 Executive Engineering Guides
+- [قائمة فحص البنية التحتية (IT Audit) للشركات 2027](https://itegy.net/articles/company-it-infrastructure-audit-checklist-2027/): 10-point annual corporate IT & security audit checklist.
+- [دليل تكلفة ومكونات تجهيز شبكة مكتب أو شركة جديدة في مصر 2027](https://itegy.net/articles/new-office-network-setup-cost-guide-egypt-2027/): Complete 2027 Egyptian office IT & cabling budget guide.
+- [دليل اختيار جهاز UPS مناسب للسيرفرات وأجهزة المكاتب في مصر](https://itegy.net/articles/choose-ups-servers-office-power-protection-egypt/): Online vs. Line-Interactive UPS sizing for servers and racks.
+- [حماية كاميرات المراقبة والشبكات الخارجية في الشتاء والأمطار](https://itegy.net/articles/protect-cctv-outdoor-networks-winter-rain-egypt/): IP67 waterproofing, UV conduits, and PoE surge protection.
+
+## Regional On-Site IT Support Hubs in Egypt
+- [الدعم الفني وصيانة الشبكات في القاهرة — Cairo IT Support](https://itegy.net/cairo-it-support/)
+- [الدعم الفني وصيانة الشبكات في الجيزة — Giza IT Support](https://itegy.net/giza-it-support/)
+- [الدعم الفني وصيانة الشبكات في الإسكندرية — Alexandria IT Support](https://itegy.net/alexandria-it-support/)
+- [الدعم الفني وصيانة الشبكات في المنصورة — Mansoura IT Support](https://itegy.net/it-support-mansoura/)
